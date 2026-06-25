@@ -1,0 +1,11 @@
+# fine-tuning artifacts (large / regenerated)
+adapters/
+dai-dai-llama/
+data/
+Modelfile
+*.gguf
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+.claude/
